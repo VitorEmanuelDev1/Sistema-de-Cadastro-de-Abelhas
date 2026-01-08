@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro de Abelhas</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>🐝 Sistema de Cadastro de Abelhas</h1>
+    <p>Registro de espécies, nomes populares e estados de ocorrência</p>
+  </header>
+
+  <main>
+
+
+    <section class="lista-abelhas">
+      <h2>Espécies Cadastradas</h2>
+
+
+      <div class="busca">
+        <input type="text" id="busca-nome" placeholder="Buscar por nome científico...">
+      </div>
+
+
+      <div id="lista-abelhas">
+
+      </div>
+    </section>
+
+
+    <aside>
+      <h2>Cadastrar / Editar Abelha</h2>
+
+      <form>
+        <input type="hidden" id="abelha-id">
+
+        <label>Nome científico</label>
+        <input type="text" id="abelha-nome-cientifico" placeholder="Ex: Melipona quadrifasciata" required>
+
+        <label>Nomes populares</label>
+        <input type="text" id="abelha-nomes-populares" placeholder="Ex: Mandaçaia, Tiúba" required>
+
+        <label>Estados de ocorrência</label>
+        <input type="text" id="abelha-estados" placeholder="Ex: SP, MG, RJ" required>
+
+        <label>Link da foto da abelha</label>
+        <input type="url" id="abelha-foto" placeholder="https://exemplo.com/abelha.jpg" required>
+
+        <button type="submit">Salvar Abelha</button>
+      </form>
+    </aside>
+
+  </main>
+
+  <footer>
+    <p>Projeto acadêmico - Tecnologia para Internet 🐝</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+  <script type="module" src="./js/main.js"></script>
+
+</body>
+
+</html>

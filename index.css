@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+:root {
+  --amarelo: #f4b400;
+  --cinza-claro: #f5f5f5;
+  --cinza: #666;
+  --preto: #222;
+  --vermelho: #d9534f;
+  --branco: #fff;
+}
+
+
+body {
+  background-color: var(--cinza-claro);
+  color: var(--preto);
+}
+
+
+header {
+  background-color: var(--amarelo);
+  padding: 25px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2rem;
+}
+
+header p {
+  margin-top: 8px;
+  color: var(--preto);
+}
+
+main {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+}
+
+
+.lista-abelhas h2 {
+  margin-bottom: 15px;
+}
+
+
+.busca input {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* CONTAINER DOS CARDS */
+#lista-abelhas {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* CARD */
+.card-abelha {
+  background-color: var(--branco);
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* IMAGEM */
+.card-abelha img {
+  width: 100%;
+  max-height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* TEXTOS */
+.card-abelha h3 {
+  margin-top: 12px;
+  font-size: 1.3rem;
+}
+
+.card-abelha p {
+  margin-top: 8px;
+  color: var(--cinza);
+}
+
+/* AÇÕES */
+.acoes {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.acoes button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
+aside {
+  background-color: var(--branco);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+aside h2 {
+  margin-bottom: 15px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+form label {
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+form input {
+  margin-top: 5px;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  margin-top: 20px;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--amarelo);
+  font-weight: bold;
+  cursor: pointer;
+}
+
+form button:hover {
+  opacity: 0.9;
+}
+
+/* FOOTER */
+footer {
+  background-color: var(--amarelo);
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+@media (max-width: 900px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+}
